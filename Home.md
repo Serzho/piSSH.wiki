@@ -77,10 +77,8 @@ __Принцип работы:__
 ### self.getMode(self)
 **Возвращает текущий режим отсеивания пользователей**
 
-### self.connecting(self, AutoAddPolicy, returnInfo, printInfo)
+### self.connecting(self, AutoAddPolicy = False, returnInfo = False, printInfo = True)
 **Подключение к клиенту**
-
-__Принцип работы:__
 
 * Если параметр AutoAddPolicy == True, устанавливается автоматическое
 добавление ключа
@@ -88,3 +86,28 @@ __Принцип работы:__
 * Если returnInfo == True, возвращается успешность подключения (True или False)
 * Если printInfo == True, выводится этапы выполнения функции
 
+### self.command(self, sudo = False, returnInfo = False, command = '', printInfo = False, inputting = '')
+**Выполнение команды на клиенте**
+
+* Если параметр sudo == True, команда выполняется с правами суперпользователя
+* Если returnInfo == True, возвращается результат выполнения команды
+* Если printInfo == True, выводится этапы выполнения функции
+* В параметр command нужно передать команду для выполнения
+* В параметр inputting, передается то, что нужно прописать после выполнения команды
+
+### self.reboot(self)
+**Перезагрузка клиента**
+
+* С помощью self.command() выполняется перезагрузка клиента
+
+### self.shutdown(self)
+**Выключение клиента**
+
+* С помощью self.command() выполняется выключение клиента
+
+### self.getAllConnectedUsers(self, printInfo = False)
+**Получение всех пользователей на клиенте**
+* Если printInfo == True, выводится этапы выполнения функции а также все пользователи,
+подключенные к клиенту
+* С помощью self.command() получает всех пользователей
+* Все пользователи записываются в self._users()
