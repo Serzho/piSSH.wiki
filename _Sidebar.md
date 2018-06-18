@@ -21,5 +21,9 @@
   * **[client.kickAllUsers()](https://github.com/Serzho/piSSH/wiki/Client#selfkickallusersself-allowusers--uuser)**
   * **[client.banUsers()](https://github.com/Serzho/piSSH/wiki/Client#selfbanusersself-banusers)**
   * **[client.allowUsers()](https://github.com/Serzho/piSSH/wiki/Client#selfallowusersself-allowusers)**
-  * **[client.stopBanning()](https://github.com/Serzho/piSSH/wiki/Client#selfstopbanningself-u)**
-  * **[client.stopBanning()](https://github.com/Serzho/piSSH/wiki/Client#selfstopbanningself-u)**
+  * **[client.downloadFile()](https://github.com/Serzho/piSSH/wiki/Client#selfdownloadfileself-originalname---finalname---istree--false)**
+  * **[client.findFile()](https://github.com/Serzho/piSSH/wiki/Client#selffindfileself-name---expansion---printinfo--true)**
+  * **[client.getFiles()](https://github.com/Serzho/piSSH/wiki/Client#selfgetfilesself)**
+  * **[client.__updateStatus()](https://github.com/Serzho/piSSH/wiki/Client#self__updatestatusself-status-printinfo--true)**
+  * **[client.__log()](https://github.com/Serzho/piSSH/wiki/Client#self__logself-string)**
+  * **[client.__format()](https://github.com/Serzho/piSSH/wiki/Client#self__formatself-s--)**
