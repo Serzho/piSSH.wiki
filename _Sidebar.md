@@ -27,3 +27,13 @@
   * **[client.__updateStatus()](https://github.com/Serzho/piSSH/wiki/Client#self__updatestatusself-status-printinfo--true)**
   * **[client.__log()](https://github.com/Serzho/piSSH/wiki/Client#self__logself-string)**
   * **[client.__format()](https://github.com/Serzho/piSSH/wiki/Client#self__formatself-s--)**
+
+* ## **[User](https://github.com/Serzho/piSSH/wiki/User)**
+  * **[user.ip](https://github.com/Serzho/piSSH/wiki/User#selfip)**
+  * **[user.number](https://github.com/Serzho/piSSH/wiki/User#selfnumber)**
+  * **[user.loginTime](https://github.com/Serzho/piSSH/wiki/User#selflogintime)**
+  * **[user.init()](https://github.com/Serzho/piSSH/wiki/User#selfinitself-information--)**
+  * **[user.set()](https://github.com/Serzho/piSSH/wiki/Client#self__formatself-s--)**
+  * **[user.getIp()](https://github.com/Serzho/piSSH/wiki/User#selfgetipself)**
+  * **[user.getNumber()](https://github.com/Serzho/piSSH/wiki/User#selfgetnumberself)**
+  * **[user.getLoginTime()](https://github.com/Serzho/piSSH/wiki/User#selfgetlogintimeself)**
